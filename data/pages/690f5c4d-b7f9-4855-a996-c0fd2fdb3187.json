@@ -1,0 +1,40 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50479777.73946916!2d-86.7639734!3d39.44580255207954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47900825bc5e0c17%3A0xa3fba1a8410d8507!2sZelgstrasse%2033%2C%208134%20Adliswil%2C%20Switzerland!5e0!3m2!1sen!2sus!4v1796068264969!5m2!1sen!2sus",
+      "title": "this is a test map",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "testing google map page",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "testing-google-map-page",
+  "created_at": "2026-11-30T19:52:40.250Z",
+  "created_by": "tanyaclement",
+  "updated_at": "2026-11-30T19:52:40.250Z",
+  "updated_by": "tanyaclement"
+}
