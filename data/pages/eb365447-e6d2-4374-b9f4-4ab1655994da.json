@@ -1,0 +1,199 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://jsapi.maps.arcgis.com/apps/mapviewer/index.html?webmap=180fb4ca13e4477bb6a5f87ccefe1575",
+      "title": "ArcGIS terrain map of the Iberian Peninsula",
+      "allowFullscreen": true,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "Testing the map iframe insert.",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Testing the text editor with "
+            },
+            {
+              "text": "bolded text",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "a link t",
+              "link": "tanyaclement.org"
+            },
+            {
+              "text": "hat is my webpage."
+            }
+          ]
+        }
+      ],
+      "height": 500
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Now testing something else "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://public.tableau.com/views/DeveloperSuperstore/Overview?:embed=yes",
+      "title": "Superstore sales dashboard",
+      "height": 750,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "Tableau",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Testing tableau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://calendly.com/YOUR_USERNAME/YOUR_EVENT",
+      "title": "Book an appointment",
+      "height": 700,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://tally.so/embed/3lB5BX",
+      "title": "Sample contact form",
+      "height": 500,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://www.youtube.com/embed/M7lc1UVf-VE",
+      "title": "YouTube sample video",
+      "aspectRatio": "16 / 9",
+      "allowFullscreen": true,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "testing iframes",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "testing-iframes",
+  "created_at": "2026-12-06T19:53:30.269Z",
+  "created_by": "tanyaclement",
+  "updated_at": "2026-12-06T19:53:30.269Z",
+  "updated_by": "tanyaclement"
+}
