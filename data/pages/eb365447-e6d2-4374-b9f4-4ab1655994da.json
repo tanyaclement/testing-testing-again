@@ -63,9 +63,8 @@
     },
     {
       "type": "iframe",
-      "url": "https://public.tableau.com/views/DeveloperSuperstore/Overview?:embed=yes",
+      "url": "https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:showVizHome=no&:embed=true",
       "title": "Superstore sales dashboard",
-      "height": 750,
       "allowFullscreen": false,
       "children": [
         {
@@ -82,7 +81,8 @@
             }
           ]
         }
-      ]
+      ],
+      "height": 750
     },
     {
       "type": "paragraph",
@@ -194,6 +194,6 @@
   "slug": "testing-iframes",
   "created_at": "2026-12-06T19:53:30.269Z",
   "created_by": "tanyaclement",
-  "updated_at": "2026-12-06T19:53:30.269Z",
+  "updated_at": "2026-12-06T20:41:39.014Z",
   "updated_by": "tanyaclement"
 }
